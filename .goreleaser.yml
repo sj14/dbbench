@@ -19,7 +19,7 @@ builds:
       - amd64
       - arm64
 archives:
-  - format: binary
+  - formats: [binary]
 checksum:
   name_template: "checksums.txt"
 snapshot:
